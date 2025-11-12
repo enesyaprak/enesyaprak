@@ -1,16 +1,17 @@
-## Hi there 👋
+### Hi there 👋 I'm Enes
+🚀 **Computer Engineering Senior Student | Cloud & DevOps Enthusiast**
 
-<!--
-**enesyaprak/enesyaprak** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm passionate about building scalable cloud architectures and automating development processes. Currently working on MLOps/CloudOps for my graduation thesis.
 
-Here are some ideas to get you started:
+* 🔭 I’m currently working on **Automated Model Retraining Pipelines on AWS**
+* 🌱 I’m currently learning **Advanced Docker, Kubernetes, and AWS Services**
+* ⚽ Fun fact: I'm a footballer and a natural bodybuilding enthusiast.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Tech Stack
+* **Cloud:** AWS (EC2, S3, IAM, ECS)
+* **DevOps:** Docker, CI/CD, Git
+* **Programming:** C (Data Structures), Python, Bash Scripting
+* **Tools:** Linux, VS Code, Bitvise
+
+### 📫 Connect with me
+https://www.linkedin.com/in/ensyprk/
